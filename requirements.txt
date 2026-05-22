@@ -1,0 +1,16 @@
+# Laboratorio Qwen2.5 + QLoRA para glosa -> español natural
+# Recomendado: Python 3.10 o 3.11
+torch
+transformers>=4.45.0
+datasets
+accelerate
+peft
+trl
+bitsandbytes
+sentencepiece
+protobuf
+jupyter
+ipywidgets
+evaluate
+bert-score
+rouge-score
